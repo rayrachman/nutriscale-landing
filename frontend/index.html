@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nutriscale SPPG — platform digitalisasi analisis gizi, keamanan pangan, dan pelaporan SPPG berbasis data TKPI, AI Agent, dan laporan Word A4." />
+    <title>Nutriscale SPPG — Platform Manajemen Gizi &amp; Operasional | Portofolio Rayhan</title>
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="icon" href="/assets/logo_nutriscale.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <!-- Navbar Pil Melayang -->
+    <header class="navbar-wrap">
+        <nav class="navbar-pill">
+            <a href="#" class="brand">
+                <img src="/assets/logo_nutriscale.png" alt="Logo Nutriscale" class="brand-logo" />
+                <div>
+                    <span class="brand-name">Nutriscale</span>
+                    <span class="brand-tag">SPPG NUTRITION WORKMATE</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#alur">Alur Kerja</a>
+                <a href="#fitur">Fitur Utama</a>
+                <a href="#arsitektur">Arsitektur AI</a>
+                <a href="#developer">Pengembang</a>
+            </div>
+            <a href="https://nutriscale.streamlit.app/" target="_blank" rel="noopener" class="btn-primary">
+                Buka Live Demo
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="pill-badge">Studi Kasus Data Science &amp; Operasional Gizi</div>
+                    <h1>Digitalisasi Analisis Gizi &amp; Pelaporan <span class="text-rose">SPPG</span> dalam Satu Platform</h1>
+                    <p class="hero-desc">
+                        Mengintegrasikan <strong>1.200+ database bahan pangan Indonesia (TKPI)</strong>, validasi
+                        kecukupan gizi (AKG) real-time, kontrol keamanan suhu pangan, dan generator otomatis
+                        <strong>4 laporan resmi Word A4</strong> siap cetak.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="https://nutriscale.streamlit.app/" target="_blank" rel="noopener" class="btn-primary btn-lg">
+                            Coba Live Demo
+                        </a>
+                        <button type="button" id="openChatHero" class="btn-secondary btn-lg">
+                            Tanya Asisten AI
+                        </button>
+                    </div>
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <strong class="num">1.200+</strong>
+                            <span>Data Bahan Pangan TKPI</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong class="num">4 Laporan</strong>
+                            <span>Dokumen Resmi A4</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong class="metric-sm">Fine-Tuned Qwen2.5-3B + RAG</strong>
+                            <span>Asisten AI Gizi Terkendali</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kartu Pratinjau Simulasi -->
+                <div class="hero-card" id="heroSim">
+                    <div class="mockup-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="mockup-title">Simulasi Validasi Gizi &amp; Suhu Aman</span>
+                        <span class="mockup-live">LIVE</span>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="kpi-row">
+                            <div class="kpi-box">
+                                <small>ENERGI PORSI BESAR</small>
+                                <strong><span class="num count" data-count="742" data-decimals="0">742</span> kkal</strong>
+                                <span class="badge-ok">98% AKG Terpenuhi</span>
+                            </div>
+                            <div class="kpi-box">
+                                <small>SUHU OMPRENG KLOTER 1</small>
+                                <strong><span class="num count" data-count="68.5" data-decimals="1">68.5</span> °C</strong>
+                                <span class="badge-ok">Aman (≥ 60 °C)</span>
+                            </div>
+                        </div>
+                        <div class="mockup-list">
+                            <div class="list-row">
+                                <span>Siklus Menu 2 Minggu</span>
+                                <strong>Senin–Jumat · 5 Komponen</strong>
+                            </div>
+                            <div class="list-row">
+                                <span>Substitusi Bahan Otomatis</span>
+                                <strong>Top 5 Alternatif TKPI</strong>
+                            </div>
+                            <div class="list-row">
+                                <span>Ekspor Dokumen Resmi</span>
+                                <strong>Word (.docx) Portrait &amp; Landscape</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alur Kerja 4 Langkah -->
+        <section id="alur" class="section story">
+            <div class="container">
+                <div class="section-head section-head--left">
+                    <span class="section-kicker">ALUR KERJA</span>
+                    <h2>Empat Langkah dari Penyusunan Menu hingga Laporan Siap Cetak</h2>
+                    <p>Alur operasional terstruktur yang mengikuti standar kerja ahli gizi dan tim dapur SPPG.</p>
+                </div>
+
+                <div class="story-grid">
+                    <article class="story-step" data-step="1">
+                        <div class="step-copy">
+                            <span class="step-num">01</span>
+                            <h3>Siklus Menu 2 Minggu &amp; Skala Porsi</h3>
+                            <p>
+                                Susun matriks 10 hari kerja untuk 5 komponen menu, telusuri bahan dari 1.200+ data TKPI,
+                                dan hitung berat bersih otomatis memakai <code>%BDD</code> untuk Porsi Kecil maupun Porsi Besar.
+                            </p>
+                        </div>
+                        <div class="step-scene">
+                            <div class="scene-card scene-matrix">
+                                <div class="scene-top">
+                                    <span class="scene-tag">MATRIKS TKPI</span>
+                                    <span class="scene-meta">2 Minggu · 10 Hari Kerja</span>
+                                </div>
+                                <div class="matrix" role="img" aria-label="Ilustrasi matriks menu 5 komponen Senin sampai Jumat">
+                                    <div class="matrix-row matrix-head">
+                                        <span>Komponen</span><span>Senin</span><span>Selasa</span><span>Rabu</span><span>Kamis</span><span>Jumat</span>
+                                    </div>
+                                    <div class="matrix-row">
+                                        <span>Makanan Pokok</span><span>Nasi</span><span>Nasi</span><span>Kentang</span><span>Nasi</span><span>Nasi</span>
+                                    </div>
+                                    <div class="matrix-row">
+                                        <span>Lauk Hewani</span><span>Ayam</span><span>Telur</span><span>Ikan</span><span>Ayam</span><span>Telur</span>
+                                    </div>
+                                    <div class="matrix-row">
+                                        <span>Lauk Nabati</span><span>Tempe</span><span>Tahu</span><span>Tempe</span><span>Tahu</span><span>Tempe</span>
+                                    </div>
+                                    <div class="matrix-row">
+                                        <span>Sayur</span><span>Bayam</span><span>Wortel</span><span>Kangkung</span><span>Sop</span><span>Buncis</span>
+                                    </div>
+                                    <div class="matrix-row">
+                                        <span>Buah</span><span>Pisang</span><span>Jeruk</span><span>Pepaya</span><span>Semangka</span><span>Pisang</span>
+                                    </div>
+                                </div>
+                                <div class="formula"><span class="formula-label">RUMUS</span><code>Berat Bersih = Berat Kotor × (%BDD / 100)</code></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="story-step" data-step="2">
+                        <div class="step-copy">
+                            <span class="step-num">02</span>
+                            <h3>Validasi % AKG &amp; Belanja Massal</h3>
+                            <p>
+                                Evaluasi energi, protein, lemak, karbohidrat, dan serat tiap porsi terhadap AKG kelompok
+                                sasaran, lalu hitung kebutuhan belanja bahan dalam skala massal.
+                            </p>
+                        </div>
+                        <div class="step-scene">
+                            <div class="scene-card scene-akg">
+                                <div class="scene-top">
+                                    <span class="scene-tag">VALIDASI % AKG</span>
+                                    <span class="scene-meta">Ilustrasi Porsi Besar</span>
+                                </div>
+                                <div class="akg-rows">
+                                    <div class="akg-row"><span>Energi</span><div class="bar"><i style="--v:.98"></i></div><b class="num">98%</b></div>
+                                    <div class="akg-row"><span>Protein</span><div class="bar"><i style="--v:.94"></i></div><b class="num">94%</b></div>
+                                    <div class="akg-row"><span>Lemak</span><div class="bar"><i style="--v:.86"></i></div><b class="num">86%</b></div>
+                                    <div class="akg-row"><span>Karbohidrat</span><div class="bar"><i style="--v:.97"></i></div><b class="num">97%</b></div>
+                                    <div class="akg-row"><span>Serat</span><div class="bar"><i style="--v:.82"></i></div><b class="num">82%</b></div>
+                                </div>
+                                <div class="scene-foot">
+                                    <span class="chip-tag">PK</span><span class="chip-tag">PB</span><span class="chip-tag">B3</span>
+                                    <span class="scene-meta">Skala belanja massal otomatis</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="story-step" data-step="3">
+                        <div class="step-copy">
+                            <span class="step-num">03</span>
+                            <h3>Kontrol Suhu Masak &amp; Ruang</h3>
+                            <p>
+                                Catat suhu makanan masuk ompreng per kloter dan suhu ruang penyimpanan dua kali sehari,
+                                dengan peringatan dini ketika pembacaan masuk zona bahaya.
+                            </p>
+                        </div>
+                        <div class="step-scene">
+                            <div class="scene-card scene-temp">
+                                <div class="scene-top">
+                                    <span class="scene-tag">GRAFIK SUHU</span>
+                                    <span class="scene-meta">Ompreng Kloter 1 · 2× Sehari</span>
+                                </div>
+                                <div class="temp-chart">
+                                    <svg viewBox="0 0 340 150" role="img" aria-label="Ilustrasi grafik suhu ompreng dengan batas aman 60 derajat Celsius">
+                                        <defs>
+                                            <linearGradient id="safeBand" x1="0" x2="0" y1="0" y2="1">
+                                                <stop offset="0%" stop-color="#15803D" stop-opacity=".22" />
+                                                <stop offset="100%" stop-color="#15803D" stop-opacity=".04" />
+                                            </linearGradient>
+                                        </defs>
+                                        <rect x="0" y="18" width="340" height="52" fill="url(#safeBand)" rx="6" />
+                                        <line x1="0" y1="70" x2="340" y2="70" stroke="#15803D" stroke-width="1.5" stroke-dasharray="5 5" />
+                                        <text x="6" y="64" class="svg-label">AMAN ≥ 60 °C</text>
+                                        <polyline class="temp-line" points="14,96 74,84 134,60 194,46 254,56 326,40" fill="none" stroke="#E11D48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                                        <circle class="temp-dot" cx="134" cy="60" r="5" fill="#E11D48" />
+                                        <circle class="temp-dot" cx="326" cy="40" r="5" fill="#15803D" />
+                                        <text x="284" y="30" class="svg-value">68.5 °C</text>
+                                    </svg>
+                                </div>
+                                <div class="temp-legend">
+                                    <span>Freezer ≤ -18 °C</span>
+                                    <span>Chiller 0–5 °C</span>
+                                    <span>Gudang Kering ≤ 25 °C</span>
+                                    <span>Gudang Basah 10–15 °C</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="story-step" data-step="4">
+                        <div class="step-copy">
+                            <span class="step-num">04</span>
+                            <h3>Pratinjau &amp; Ekspor 4 Laporan Word A4</h3>
+                            <p>
+                                Tinjau lembar A4 langsung di layar, lalu ekspor 4 laporan resmi Word lengkap dengan kop
+                                surat, grafik suhu, foto bukti, dan kolom tanda tangan.
+                            </p>
+                        </div>
+                        <div class="step-scene">
+                            <div class="scene-card scene-doc">
+                                <div class="scene-top">
+                                    <span class="scene-tag">PRATINJAU DOKUMEN</span>
+                                    <span class="scene-meta">Word (.docx) · A4</span>
+                                </div>
+                                <div class="doc-stage">
+                                    <div class="doc-page" role="img" aria-label="Ilustrasi halaman dokumen Word A4 berkop surat">
+                                        <div class="doc-kop">
+                                            <span class="doc-logo"></span>
+                                            <div class="doc-kop-lines"><i></i><i></i></div>
+                                            <span class="doc-logo"></span>
+                                        </div>
+                                        <div class="doc-title">Kandungan Gizi Harian</div>
+                                        <div class="doc-table">
+                                            <span></span><span></span><span></span>
+                                            <span></span><span></span><span></span>
+                                            <span></span><span></span><span></span>
+                                        </div>
+                                        <div class="doc-sign"><i></i><span>Pengesahan</span></div>
+                                    </div>
+                                </div>
+                                <div class="scene-foot">
+                                    <span class="chip-tag">Portrait</span><span class="chip-tag">Landscape</span>
+                                    <span class="scene-meta">4 laporan resmi siap cetak</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fitur Utama -->
+        <section id="fitur" class="section section-alt">
+            <div class="container">
+                <div class="section-head section-head--split">
+                    <div>
+                        <span class="section-kicker">KAPABILITAS SISTEM</span>
+                        <h2>Dirancang untuk Efisiensi Ahli Gizi &amp; Tim Dapur SPPG</h2>
+                    </div>
+                    <p>Mengubah proses rekapitulasi manual menjadi alur kerja terstruktur dan minim kesalahan hitung.</p>
+                </div>
+
+                <div class="bento">
+                    <article class="feat feat-7 feat-ink reveal" style="--i:0">
+                        <div class="card-num">01</div>
+                        <h3>Siklus 10 Hari &amp; %BDD</h3>
+                        <p>
+                            Menyusun matriks menu 2 minggu (10 hari kerja) untuk 5 komponen, dengan pencarian instan
+                            bahan TKPI dan perhitungan berat bersih otomatis melalui rumus
+                            <code>Berat Bersih = Berat Kotor × (%BDD / 100)</code>.
+                        </p>
+                        <div class="feat-visual feat-formula">
+                            <span>Berat Kotor</span><b>×</b><span>%BDD / 100</span><b>=</b><span class="out">Berat Bersih</span>
+                        </div>
+                    </article>
+
+                    <article class="feat feat-5 reveal" style="--i:1">
+                        <div class="card-num">02</div>
+                        <h3>Duplikasi Porsi PK → PB</h3>
+                        <p>
+                            Menyalin seluruh susunan bahan dan gramasi Porsi Kecil ke Porsi Besar dalam satu klik
+                            melalui tombol Salin &amp; Skalakan, termasuk faktor pengali porsi seperti 1.5x agar konsisten
+                            tanpa input ulang.
+                        </p>
+                        <div class="feat-visual feat-scale">
+                            <span class="scale-pill">PK</span>
+                            <span class="scale-arrow">→</span>
+                            <span class="scale-pill scale-pill--hot">PB</span>
+                            <b class="num">1.5x</b>
+                        </div>
+                    </article>
+
+                    <article class="feat feat-5 reveal" style="--i:2">
+                        <div class="card-num">03</div>
+                        <h3>Validasi % AKG (PK/PB/B3)</h3>
+                        <p>
+                            Memvalidasi pemenuhan energi, protein, lemak, karbohidrat, dan serat terhadap AKG untuk
+                            kelompok sasaran Porsi Kecil (TK/PAUD, SD 1–3), Porsi Besar (SD 4–6, SMP, SMA), serta B3
+                            (Ibu Hamil, Ibu Menyusui, Balita).
+                        </p>
+                        <div class="feat-visual feat-chips">
+                            <span class="chip-tag">TK/PAUD</span><span class="chip-tag">SD 1–3</span>
+                            <span class="chip-tag">SD 4–6</span><span class="chip-tag">SMP</span>
+                            <span class="chip-tag">SMA</span><span class="chip-tag">B3</span>
+                        </div>
+                    </article>
+
+                    <article class="feat feat-7 reveal" style="--i:3">
+                        <div class="card-num">04</div>
+                        <h3>Pencari 5 Bahan Pengganti</h3>
+                        <p>
+                            Merekomendasikan hingga 5 bahan TKPI alternatif berdasarkan kemiripan profil energi dan
+                            protein per 100 gram, sehingga substitusi bahan tetap mempertahankan nilai gizi menu.
+                        </p>
+                        <div class="feat-visual feat-swaps">
+                            <span class="swap-row"><b>Ayam</b><i></i><b>Ikan</b><em>Top 5</em></span>
+                            <span class="swap-row"><b>Tempe</b><i></i><b>Tahu</b><em>Top 5</em></span>
+                        </div>
+                    </article>
+
+                    <article class="feat feat-5 reveal" style="--i:4">
+                        <div class="card-num">05</div>
+                        <h3>Pemantauan Suhu 2 Titik Kritis</h3>
+                        <p>
+                            Memantau titik kritis suhu makanan masuk ompreng (aman ≥ 60 °C) dan suhu ruang penyimpanan
+                            dua kali sehari: Freezer (≤ -18 °C), Chiller (0–5 °C), Gudang Kering (≤ 25 °C), dan
+                            Gudang Basah (10–15 °C).
+                        </p>
+                        <div class="feat-visual feat-temps">
+                            <span><i class="dot-safe"></i><b class="num">68.5 °C</b> ompreng</span>
+                            <span><i class="dot-safe"></i><b class="num">-18 °C</b> freezer</span>
+                            <span><i class="dot-safe"></i><b class="num">0–5 °C</b> chiller</span>
+                        </div>
+                    </article>
+
+                    <article class="feat feat-7 reveal" style="--i:5">
+                        <div class="card-num">06</div>
+                        <h3>Generator 4 Laporan Word A4</h3>
+                        <p>
+                            Menghasilkan 4 laporan siap cetak berkop surat 2 logo: Kandungan Gizi Harian (Portrait),
+                            Siklus Menu 2 Minggu (Landscape), Rekapitulasi Suhu Makanan (Portrait), dan Diagram Suhu
+                            Ruang dengan grafik tren serta pita zona aman (Landscape).
+                        </p>
+                        <div class="feat-visual feat-docs">
+                            <span class="doc-sheet"></span>
+                            <span class="doc-sheet doc-sheet--land"></span>
+                            <span class="doc-sheet"></span>
+                            <span class="doc-sheet doc-sheet--land"></span>
+                            <b class="num">4 × A4</b>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Arsitektur Sistem & AI Engineering -->
+        <section id="arsitektur" class="section section-dark">
+            <div class="container">
+                <div class="section-head section-head--left">
+                    <span class="section-kicker">ARSITEKTUR &amp; AI ENGINEERING</span>
+                    <h2>Pendekatan Hybrid: Deterministik &amp; Custom SLM + RAG</h2>
+                    <p>Memisahkan perhitungan gizi presisi dengan asisten tanya-jawab berbasis Fine-Tuned Small Language Model.</p>
+                </div>
+
+                <div class="arch-flow" id="archFlow">
+                    <div class="arch-node">
+                        <div class="node-head">
+                            <span class="node-id">ENGINE 01</span>
+                            <h3>Core Deterministic Engine</h3>
+                        </div>
+                        <ul class="clean-list">
+                            <li><strong>Python &amp; Pandas:</strong> Pemrosesan nutrisi TKPI, skala gramasi massal, dan normalisasi profil bahan pangan.</li>
+                            <li><strong>SQLite3:</strong> Penyimpanan lokal terstruktur untuk siklus menu, pencatatan suhu, dan data operasional.</li>
+                            <li><strong>python-docx &amp; Matplotlib:</strong> Pembuatan grafik tren zona aman suhu ruang dan tata letak 4 laporan Word A4 otomatis.</li>
+                        </ul>
+                        <p class="arch-note">Seluruh perhitungan gizi dan dokumen bersifat deterministik — hasil dapat direproduksi dan diverifikasi.</p>
+                        <div class="node-tags">
+                            <span>Python</span><span>Pandas</span><span>SQLite3</span>
+                        </div>
+                    </div>
+
+                    <div class="arch-connector" aria-hidden="true">
+                        <span class="conn-label">Data TKPI · Tool Calling</span>
+                        <div class="conn-line"><span class="conn-pulse"></span></div>
+                        <span class="conn-label">Grounded Responses</span>
+                    </div>
+
+                    <div class="arch-node arch-node--slm">
+                        <div class="node-head">
+                            <span class="node-id">ENGINE 02</span>
+                            <h3>Custom SLM + Hybrid RAG</h3>
+                        </div>
+                        <ul class="clean-list">
+                            <li><strong>Qwen2.5-3B QLoRA:</strong> Small Language Model yang di-fine-tune pada data gizi TKPI Indonesia dan skema tool calling SPPG.</li>
+                            <li><strong>Hybrid Retrieval (TF-IDF + TKPI):</strong> Menggabungkan kesamaan kosinus TF-IDF atas pedoman operasional dengan pencarian terstruktur dataset TKPI.</li>
+                            <li><strong>Grounded Responses:</strong> Jawaban berbasis fakta gizi TKPI dan standar suhu resmi, bukan opini model.</li>
+                        </ul>
+                        <div class="arch-links">
+                            <a href="https://huggingface.co/rayrachman" target="_blank" rel="noopener" class="btn-secondary btn-dark">
+                                Hugging Face @rayrachman
+                            </a>
+                            <a href="https://huggingface.co/datasets/rayrachman/nutriscale-sppg-dataset" target="_blank" rel="noopener" class="btn-secondary btn-dark">
+                                Dataset Gizi di Hugging Face
+                            </a>
+                        </div>
+                        <div class="node-tags">
+                            <span>Qwen2.5-3B</span><span>QLoRA</span><span>TF-IDF</span><span>RAG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profil Developer -->
+        <section id="developer" class="section dev-section">
+            <div class="container">
+                <div class="dev-card">
+                    <div class="dev-copy">
+                        <span class="section-kicker">PENGEMBANG</span>
+                        <h2>Moch Rayhan Aulia Rachman</h2>
+                        <p class="dev-role">Data Analyst · Data Scientist · AI Engineer</p>
+                        <p class="dev-bio">
+                            Lulusan Universitas Siliwangi dengan fokus pada pengembangan solusi berbasis data,
+                            machine learning, dan aplikasi analitik end-to-end menggunakan Python — dari pipeline data,
+                            fine-tuning model bahasa, hingga penyajian aplikasi untuk kebutuhan operasional SPPG.
+                        </p>
+                    </div>
+                    <div class="dev-links">
+                        <a href="https://github.com/rayrachman" target="_blank" rel="noopener" class="btn-secondary">
+                            GitHub @rayrachman
+                        </a>
+                        <a href="https://nutriscale.streamlit.app/" target="_blank" rel="noopener" class="btn-primary">
+                            Launch Nutriscale Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Nutriscale SPPG — Dikembangkan oleh Moch Rayhan Aulia Rachman.</p>
+        </div>
+    </footer>
+
+    <!-- Floating RAG Chatbot Widget -->
+    <div class="chat-widget">
+        <div id="chatWindow" class="chat-window hidden" aria-hidden="true">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <img src="/assets/logo_nutriscale.png" alt="AI" class="chat-avatar" />
+                    <div>
+                        <strong>Nutriscale AI Assistant</strong>
+                        <span>Custom SLM · TKPI &amp; Pedoman SPPG</span>
+                    </div>
+                </div>
+                <button type="button" id="closeChat" class="chat-close" aria-label="Tutup chat">✕</button>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+                <div class="msg bot">
+                    Halo! Saya asisten AI <strong>Nutriscale SPPG</strong>. Tanyakan kandungan gizi bahan pangan TKPI,
+                    batas suhu aman SPPG, atau cara penggunaan aplikasi.
+                </div>
+                <div class="quick-prompts">
+                    <button type="button" class="chip" data-q="Berapa batas suhu aman ompreng dan freezer SPPG?">
+                        Batas suhu aman SPPG
+                    </button>
+                    <button type="button" class="chip" data-q="Berapa gizi 100g tempe dan telur ayam?">
+                        Cek gizi tempe &amp; telur
+                    </button>
+                    <button type="button" class="chip" data-q="Apa saja 4 laporan Word A4 di Nutriscale?">
+                        4 Laporan Resmi A4
+                    </button>
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-form">
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Tulis pertanyaan gizi atau fitur..."
+                    autocomplete="off"
+                    required
+                />
+                <button type="submit" id="chatSend">Kirim</button>
+            </form>
+        </div>
+
+        <button type="button" id="chatToggle" class="chat-fab" aria-label="Buka Asisten AI">
+            <span class="fab-label">Tanya Nutriscale AI</span>
+        </button>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

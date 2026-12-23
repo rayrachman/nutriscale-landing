@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.ipynb
+nutriscale_train.jsonl
+Modelfile
+.git/
+.gitignore
+README.md
