@@ -65,22 +65,6 @@ Landing page tidak membutuhkan Docker; cukup **SDK: Static**:
 
 ---
 
-## Mengaktifkan Chat AI Live di Landing (Opsional)
-
-Landing statis tidak dapat menjalankan FastAPI. Untuk mengaktifkan chat AI:
-
-1. Deploy backend ke **Render Free Web Service** (dari repositori ini):
-   - Build Command: `pip install -r requirements.txt`
-   - Start Command: `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`
-   - Environment variable: `HF_TOKEN` (token Hugging Face dengan izin *Inference Providers*).
-2. Isi meta berikut di `frontend/index.html`, lalu push ulang ke Space:
-   ```html
-   <meta name="nutriscale-api" content="https://<url-backend-render>" />
-   ```
-3. Tanpa langkah ini, tombol chat di landing akan menampilkan tautan ke dashboard Streamlit.
-
----
-
 ## Menjalankan Secara Lokal (Frontend + Backend satu origin)
 
 1. **Clone repositori:**
