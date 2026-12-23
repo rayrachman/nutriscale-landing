@@ -1,15 +1,21 @@
-# 🥗 Nutriscale SPPG — Landing Page & Asisten AI Gizi
+---
+title: Nutriscale SPPG
+emoji: 🥗
+colorFrom: pink
+colorTo: red
+sdk: docker
+pinned: false
+---
 
-[![Live Space](https://shields.io🤗%20Hugging%20Face-Live%20App-FFD21E?style=for-the-badge)](https://huggingface.co)
-[![Streamlit App](https://shields.io)](https://streamlit.app)
-[![Python](https://shields.io)](https://python.org)
-[![FastAPI](https://shields.io)](https://tiangolo.com)
+# Nutriscale SPPG — Landing Page & Asisten AI Gizi
+
+[Live Space]([https://huggingface.co](https://huggingface.co/spaces/rayrachman/nutriscale-landing)) · [Streamlit App](https://nutriscale.streamlit.app)
 
 **Nutriscale SPPG** adalah platform landing page interaktif dan asisten AI berbasis *Retrieval-Augmented Generation* (RAG) untuk mendukung operasional **Satuan Pelayanan Pemenuhan Gizi (SPPG)**. Proyek ini menggabungkan antarmuka web modern dengan *backend* FastAPI untuk menjawab pertanyaan seputar kandungan gizi pangan Indonesia (TKPI) dan standar keamanan suhu makanan secara akurat.
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 
 - **Landing Page Interaktif:** Menampilkan alur kerja validasi gizi, kapabilitas sistem, dan simulasi standar keamanan pangan SPPG dengan desain modern dan responsif.
 - **Asisten AI Gizi (Hybrid RAG):** Menjawab pertanyaan konsultasi gizi dan pedoman keamanan suhu secara *real-time* berdasarkan **1.300+ data Tabel Komposisi Pangan Indonesia (TKPI)** (`data/nutrition.csv`).
@@ -21,24 +27,24 @@
 
 ---
 
-## 🏗️ Struktur Proyek
+## Struktur Proyek
 
 ```text
 nutriscale-landing/
-├── backend/                  # Server FastAPI & logika Hybrid RAG (/api/chat)
-├── frontend/                 # Halaman web statis (HTML, CSS, JS, dan aset visual)
+├── backend/                        # Server FastAPI & logika Hybrid RAG (/api/chat)
+├── frontend/                       # Halaman web statis (HTML, CSS, JS, dan aset visual)
 ├── data/
-│   └── nutrition.csv         # Basis data 1.300+ bahan pangan TKPI
-├── prepare_dataset.py        # Skrip pra-pemrosesan dataset pelatihan SLM
+│   └── nutrition.csv               # Basis data 1.300+ bahan pangan TKPI
+├── prepare_dataset.py              # Skrip pra-pemrosesan dataset pelatihan SLM
 ├── colab_retrain_nutriscale.ipynb  # Notebook fine-tuning QLoRA (Qwen2.5-3B)
-├── nutriscale_train.jsonl    # Dataset format instruksi untuk fine-tuning
-├── Dockerfile                # Konfigurasi container untuk Hugging Face Spaces
-└── requirements.txt          # Daftar dependensi Python
+├── nutriscale_train.jsonl          # Dataset format instruksi untuk fine-tuning
+├── Dockerfile                      # Konfigurasi container untuk Hugging Face Spaces
+└── requirements.txt                # Daftar dependensi Python
 ```
 
 ---
 
-## 🚀 Menjalankan Secara Lokal
+## Menjalankan Secara Lokal
 
 1. **Clone repositori ini:**
    ```bash
@@ -65,7 +71,7 @@ nutriscale-landing/
 
 ---
 
-## 🐳 Deployment (Hugging Face Spaces — Docker)
+## Deployment (Hugging Face Spaces — Docker)
 
 Proyek ini sudah dikonfigurasi untuk berjalan penuh (Frontend + Backend FastAPI) menggunakan **Docker SDK** di Hugging Face Spaces:
 
@@ -78,7 +84,7 @@ Proyek ini sudah dikonfigurasi untuk berjalan penuh (Frontend + Backend FastAPI)
 
 ---
 
-## 👨‍💻 Pengembang
+## Pengembang
 
 **Moch Rayhan Aulia Rachman**  
 - **Live Demo (Space):** [huggingface.co/spaces/rayrachman/nutriscale-landing](https://huggingface.co)
